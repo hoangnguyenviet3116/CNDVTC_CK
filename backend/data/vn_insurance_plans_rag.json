@@ -1,0 +1,310 @@
+{
+  "metadata": {
+    "version": "2026.1",
+    "currency": "VND",
+    "reference_sources": [
+      "Quy tắc Bảo Việt An Gia (2025-2026)",
+      "Quy tắc Bảo hiểm Sức khỏe PVI Care (2025-2026)",
+      "Quy tắc Bảo hiểm PTI Vững Tâm (2025-2026)"
+    ],
+    "notes": "Kho tri thức chuẩn hóa phục vụ Local RAG và bộ mô phỏng bồi thường MediSave Silver"
+  },
+  "plans": [
+    {
+      "plan_code": "BV_AG_GOLD",
+      "provider": "Bảo Việt",
+      "plan_name": "Bảo Việt An Gia — Gói Vàng",
+      "tier": "Toàn diện",
+      "annual_premium_vnd": 4200000,
+      "annual_limit_vnd": 200000000,
+      "inpatient_daily_limit_vnd": 2000000,
+      "outpatient_limit_vnd": 10000000,
+      "waiting_days_normal": 30,
+      "waiting_days_preexisting": 365,
+      "copay_percent": 20,
+      "public_hospital_copay_percent": 0,
+      "min_age": 18,
+      "max_age": 70,
+      "suitable_conditions": [
+        "Không bệnh nền",
+        "Cao huyết áp",
+        "Xương khớp"
+      ],
+      "commission_rate": 0.2,
+      "exclusions_summary": "Loại trừ bệnh có sẵn trong 365 ngày đầu, bệnh bẩm sinh, rối loạn tâm thần, thẩm mỹ, thực phẩm chức năng.",
+      "clauses": [
+        {
+          "clause_code": "Điều 3, Khoản 2",
+          "topic": "Độ tuổi tham gia",
+          "title": "Điều kiện độ tuổi tham gia và tái tục Bảo Việt An Gia",
+          "content": "Nhận bảo hiểm mới từ 18 đến 65 tuổi; khách hàng đã tham gia liên tục được phép tái tục đến hết 70 tuổi với mức phí điều chỉnh theo khung tuổi."
+        },
+        {
+          "clause_code": "Điều 4, Khoản 1",
+          "topic": "Thời gian chờ",
+          "title": "Thời gian chờ áp dụng cho Bảo Việt An Gia",
+          "content": "Áp dụng thời gian chờ 0 ngày đối với tai nạn; 30 ngày đối với ốm đau, bệnh tật thông thường; 90 ngày đối với bệnh lý hô hấp đặc thù; 365 ngày đối với bệnh đặc biệt và bệnh có sẵn (như tiểu đường biến chứng, tim mạch bẩm sinh hoặc cao huyết áp mãn tính đã chẩn đoán trước ngày hiệu lực)."
+        },
+        {
+          "clause_code": "Điều 6, Khoản 1",
+          "topic": "Quyền lợi nội trú",
+          "title": "Hạn mức nằm viện nội trú và phẫu thuật",
+          "content": "Chi trả chi phí phòng giường bệnh nội trú tối đa 2.000.000 VNĐ/ngày (tối đa 60 ngày/năm), tổng hạn mức quyền lợi chính 200.000.000 VNĐ/năm bao gồm chi phí phẫu thuật, xét nghiệm cận lâm sàng và thuốc điều trị theo chỉ định bác sĩ."
+        },
+        {
+          "clause_code": "Điều 7, Khoản 2",
+          "topic": "Đồng chi trả",
+          "title": "Tỷ lệ đồng chi trả theo tuyến bệnh viện",
+          "content": "Miễn đồng chi trả (0%) khi điều trị tại bệnh viện công lập; áp dụng đồng chi trả 20% trên tổng chi phí y tế hợp lệ khi điều trị tại bệnh viện tư nhân hoặc bệnh viện quốc tế."
+        },
+        {
+          "clause_code": "Điều 9, Khoản 4",
+          "topic": "Loại trừ",
+          "title": "Các điểm loại trừ chung của Bảo Việt An Gia",
+          "content": "Không thuộc phạm vi bảo hiểm: bệnh có sẵn chưa qua thời gian chờ 365 ngày, bệnh bẩm sinh, bệnh tâm thần, điều trị nha khoa thẩm mỹ, vitamin/thực phẩm chức năng không nhằm mục đích điều trị bệnh cấp tính, và chi phí điều trị không có hóa đơn tài chính hợp lệ."
+        }
+      ]
+    },
+    {
+      "plan_code": "PVI_CARE_SILVER",
+      "provider": "PVI",
+      "plan_name": "PVI Care — Chương trình Bạc",
+      "tier": "Cân bằng",
+      "annual_premium_vnd": 3150000,
+      "annual_limit_vnd": 150000000,
+      "inpatient_daily_limit_vnd": 1500000,
+      "outpatient_limit_vnd": 6000000,
+      "waiting_days_normal": 30,
+      "waiting_days_preexisting": 365,
+      "copay_percent": 20,
+      "public_hospital_copay_percent": 20,
+      "min_age": 18,
+      "max_age": 75,
+      "suitable_conditions": [
+        "Không bệnh nền",
+        "Hô hấp",
+        "Cao huyết áp"
+      ],
+      "commission_rate": 0.2,
+      "exclusions_summary": "Loại trừ suy thận mạn chạy thận nhân tạo, ung thư phát sinh trước hoặc trong 90 ngày đầu, bệnh có sẵn trong 365 ngày đầu, tâm thần, tự gây thương tích.",
+      "clauses": [
+        {
+          "clause_code": "Điều 4, Khoản 2",
+          "topic": "Thời gian chờ",
+          "title": "Thời gian chờ của gói PVI Care",
+          "content": "Thời gian chờ 30 ngày với bệnh thông thường; 90 ngày đối với bệnh viêm phổi, hen suyễn cấp và các bệnh lý hô hấp tái phát; 365 ngày đối với bệnh đặc biệt và bệnh có sẵn (cao huyết áp độ 2 trở lên, tiểu đường tuýp 2, bệnh mạch vành, thoái hóa khớp nặng)."
+        },
+        {
+          "clause_code": "Điều 5, Khoản 3",
+          "topic": "Quyền lợi nội trú",
+          "title": "Chi trả tiền giường và điều trị nội trú PVI Care",
+          "content": "Hạn mức tiền phòng giường nội trú tối đa 1.500.000 VNĐ/ngày (không quá 60 ngày/năm), tổng hạn mức bảo hiểm 150.000.000 VNĐ/năm; hỗ trợ quyền lợi ngoại trú 6.000.000 VNĐ/năm."
+        },
+        {
+          "clause_code": "Điều 6, Khoản 4",
+          "topic": "Đồng chi trả",
+          "title": "Quy định đồng chi trả với người cao tuổi PVI Care",
+          "content": "Người được bảo hiểm từ đủ 60 đến 75 tuổi áp dụng tỷ lệ đồng chi trả cố định 20% trên số tiền yêu cầu bồi thường hợp lệ đối với cả điều trị nội trú và ngoại trú."
+        },
+        {
+          "clause_code": "Điều 8, Khoản 1",
+          "topic": "Loại trừ",
+          "title": "Danh mục bệnh và hành vi loại trừ của PVI Care",
+          "content": "PVI Care loại trừ bảo hiểm đối với: (1) Suy thận mạn tính cần lọc máu định kỳ; (2) Bệnh ung thư được chẩn đoán trước ngày tham gia hoặc trong 90 ngày đầu; (3) Bệnh lý tâm thần, rối loạn giấc ngủ; (4) Chấn thương do tự gây ra, sử dụng chất kích thích; (5) Bệnh có sẵn trong vòng 365 ngày đầu tiên của hợp đồng."
+        }
+      ]
+    },
+    {
+      "plan_code": "PTI_VUNG_TAM",
+      "provider": "PTI",
+      "plan_name": "PTI Vững Tâm — An Khang Vi Mô",
+      "tier": "Vi mô Tiết kiệm",
+      "annual_premium_vnd": 1850000,
+      "annual_limit_vnd": 80000000,
+      "inpatient_daily_limit_vnd": 1000000,
+      "outpatient_limit_vnd": 3000000,
+      "waiting_days_normal": 30,
+      "waiting_days_preexisting": 365,
+      "copay_percent": 10,
+      "public_hospital_copay_percent": 10,
+      "min_age": 45,
+      "max_age": 75,
+      "suitable_conditions": [
+        "Không bệnh nền",
+        "Cao huyết áp",
+        "Xương khớp",
+        "Hô hấp",
+        "Tiểu đường"
+      ],
+      "commission_rate": 0.2,
+      "exclusions_summary": "Loại trừ khám sức khỏe tổng quát không có chẩn đoán bệnh, cấy ghép nội tạng, điều trị thử nghiệm, biến chứng bệnh có sẵn năm đầu.",
+      "clauses": [
+        {
+          "clause_code": "Điều 2, Khoản 1",
+          "topic": "Độ tuổi tham gia",
+          "title": "Mở rộng độ tuổi cho người cao tuổi PTI Vững Tâm",
+          "content": "Thiết kế chuyên biệt cho người từ 45 đến 75 tuổi nhằm bổ sung lớp bảo vệ tài chính sau BHYT nhà nước, chấp nhận cấp đơn mới đến 75 tuổi với bảng câu hỏi sức khỏe rút gọn."
+        },
+        {
+          "clause_code": "Điều 4, Khoản 1",
+          "topic": "Thời gian chờ",
+          "title": "Thời gian chờ PTI Vững Tâm",
+          "content": "0 ngày cho tai nạn; 30 ngày cho bệnh thông thường; 365 ngày đối với các bệnh đặc biệt và bệnh có sẵn như tiểu đường, xương khớp mãn tính, bệnh tim mạch và tăng huyết áp."
+        },
+        {
+          "clause_code": "Điều 5, Khoản 1",
+          "topic": "Quyền lợi nội trú",
+          "title": "Quyền lợi phối hợp BHYT và đồng chi trả 10%",
+          "content": "Thanh toán phần chi phí đồng chi trả BHYT và chi phí điều trị nội trú phát sinh tối đa 1.000.000 VNĐ/ngày (tối đa 80.000.000 VNĐ/năm), áp dụng tỷ lệ đồng chi trả nhẹ chỉ 10%."
+        },
+        {
+          "clause_code": "Điều 8, Khoản 3",
+          "topic": "Loại trừ",
+          "title": "Điểm loại trừ bảo hiểm PTI Vững Tâm",
+          "content": "Loại trừ: (1) Khám sức khỏe định kỳ, tầm soát không phát sinh triệu chứng bệnh; (2) Chi phí ghép tạng hoặc bộ phận giả nhân tạo; (3) Phương pháp điều trị thử nghiệm chưa được Bộ Y tế cấp phép; (4) Biến chứng trực tiếp của bệnh có sẵn phát sinh trong 365 ngày đầu."
+        }
+      ]
+    },
+    {
+      "plan_code": "BV_TAM_AN",
+      "provider": "Bảo Việt",
+      "plan_name": "Bảo Việt Tâm An — Trợ cấp Nằm viện Vi mô",
+      "tier": "Trợ cấp Vi mô",
+      "annual_premium_vnd": 1200000,
+      "annual_limit_vnd": 60000000,
+      "inpatient_daily_limit_vnd": 800000,
+      "outpatient_limit_vnd": 0,
+      "waiting_days_normal": 30,
+      "waiting_days_preexisting": 365,
+      "copay_percent": 0,
+      "public_hospital_copay_percent": 0,
+      "min_age": 50,
+      "max_age": 75,
+      "suitable_conditions": [
+        "Không bệnh nền",
+        "Cao huyết áp",
+        "Tiểu đường",
+        "Tim mạch",
+        "Xương khớp",
+        "Hô hấp"
+      ],
+      "commission_rate": 0.2,
+      "exclusions_summary": "Chỉ chi trả nằm viện nội trú từ 24h trở lên; loại trừ điều trị ngoại trú, bệnh có sẵn 365 ngày đầu, phục hồi chức năng không nằm viện.",
+      "clauses": [
+        {
+          "clause_code": "Điều 4, Khoản 1",
+          "topic": "Thời gian chờ",
+          "title": "Thời gian chờ trợ cấp nằm viện Bảo Việt Tâm An",
+          "content": "Áp dụng thời gian chờ 30 ngày cho bệnh thông thường và 365 ngày cho bệnh có sẵn, bệnh đặc biệt; tai nạn được bảo vệ ngay sau khi đóng phí (0 ngày)."
+        },
+        {
+          "clause_code": "Điều 5, Khoản 2",
+          "topic": "Quyền lợi nội trú",
+          "title": "Cơ chế trợ cấp khoán ngày nằm viện 0% đồng chi trả",
+          "content": "Chi trả trợ cấp khoán cố định 800.000 VNĐ/ngày nằm viện nội trú (tối đa 60.000.000 VNĐ/năm), không áp dụng đồng chi trả (0%), chi trả song song độc lập với BHYT và chỉ cần Giấy ra viện hợp lệ."
+        },
+        {
+          "clause_code": "Điều 9, Khoản 1",
+          "topic": "Loại trừ",
+          "title": "Điểm loại trừ của gói trợ cấp vi mô Bảo Việt Tâm An",
+          "content": "Không chi trả điều trị ngoại trú hoặc lưu viện cấp cứu dưới 24 giờ; loại trừ điều dưỡng, phục hồi chức năng dài hạn, bệnh có sẵn trong 365 ngày chờ và tai nạn do vi phạm pháp luật giao thông."
+        }
+      ]
+    },
+    {
+      "plan_code": "PVI_SENIOR_SHIELD",
+      "provider": "PVI",
+      "plan_name": "PVI Senior Shield — Bảo vệ Bệnh nền Chuyên sâu",
+      "tier": "Chuyên sâu Bệnh nền",
+      "annual_premium_vnd": 4950000,
+      "annual_limit_vnd": 250000000,
+      "inpatient_daily_limit_vnd": 2500000,
+      "outpatient_limit_vnd": 12000000,
+      "waiting_days_normal": 30,
+      "waiting_days_preexisting": 180,
+      "copay_percent": 15,
+      "public_hospital_copay_percent": 10,
+      "min_age": 50,
+      "max_age": 75,
+      "suitable_conditions": [
+        "Tim mạch",
+        "Tiểu đường",
+        "Cao huyết áp"
+      ],
+      "commission_rate": 0.2,
+      "exclusions_summary": "Loại trừ suy tim độ IV giai đoạn cuối đã có chỉ định trước khi tham gia, thẩm mỹ, nghiện chất kích thích, chi phí không thuộc chỉ định bác sĩ.",
+      "clauses": [
+        {
+          "clause_code": "Điều 4, Khoản 3",
+          "topic": "Thời gian chờ",
+          "title": "Rút ngắn thời gian chờ bệnh nền còn 180 ngày",
+          "content": "Đặc quyền gói PVI Senior Shield: rút ngắn thời gian chờ đối với bệnh nền đã khai báo ổn định (cao huyết áp độ 1-2, tiểu đường không biến chứng, tim mạch nhẹ) xuống còn 180 ngày thay vì 365 ngày; bệnh thông thường chờ 30 ngày."
+        },
+        {
+          "clause_code": "Điều 6, Khoản 1",
+          "topic": "Quyền lợi nội trú",
+          "title": "Hạn mức điều trị chuyên khoa tim mạch và tiểu đường",
+          "content": "Hạn mức năm 250.000.000 VNĐ, tiền giường nội trú tối đa 2.500.000 VNĐ/ngày và ngoại trú 12.000.000 VNĐ/năm; áp dụng đồng chi trả 15% (10% tại bệnh viện công)."
+        },
+        {
+          "clause_code": "Điều 8, Khoản 5",
+          "topic": "Loại trừ",
+          "title": "Loại trừ chuyên biệt PVI Senior Shield",
+          "content": "Không bảo hiểm cho suy tim độ IV giai đoạn cuối, biến chứng bàn chân tiểu đường đã hoại tử trước ngày hiệu lực hợp đồng, và các vật tư y tế thẩm mỹ."
+        }
+      ]
+    },
+    {
+      "plan_code": "PTI_BAC_VANG",
+      "provider": "PTI",
+      "plan_name": "PTI Bạc Vàng — Bảo vệ Toàn diện Cao tuổi",
+      "tier": "Cao cấp",
+      "annual_premium_vnd": 5800000,
+      "annual_limit_vnd": 350000000,
+      "inpatient_daily_limit_vnd": 3000000,
+      "outpatient_limit_vnd": 15000000,
+      "waiting_days_normal": 30,
+      "waiting_days_preexisting": 365,
+      "copay_percent": 10,
+      "public_hospital_copay_percent": 0,
+      "min_age": 50,
+      "max_age": 72,
+      "suitable_conditions": [
+        "Không bệnh nền",
+        "Cao huyết áp",
+        "Tim mạch",
+        "Tiểu đường",
+        "Xương khớp",
+        "Hô hấp"
+      ],
+      "commission_rate": 0.2,
+      "exclusions_summary": "Loại trừ bệnh bẩm sinh, phẫu thuật thẩm mỹ, chi phí điều trị tại nước ngoài ngoài lãnh thổ Việt Nam, bệnh có sẵn 365 ngày đầu.",
+      "clauses": [
+        {
+          "clause_code": "Điều 4, Khoản 1",
+          "topic": "Thời gian chờ",
+          "title": "Thời gian chờ gói PTI Bạc Vàng",
+          "content": "0 ngày đối với tai nạn; 30 ngày đối với ốm đau thông thường; 365 ngày đối với bệnh đặc biệt và bệnh có sẵn."
+        },
+        {
+          "clause_code": "Điều 5, Khoản 4",
+          "topic": "Quyền lợi nội trú",
+          "title": "Quyền lợi bảo lãnh viện phí cao cấp PTI Bạc Vàng",
+          "content": "Tổng hạn mức lên tới 350.000.000 VNĐ/năm, nội trú 3.000.000 VNĐ/ngày và ngoại trú 15.000.000 VNĐ/năm; hỗ trợ bảo lãnh viện phí tại hơn 180 bệnh viện công và tư trên toàn quốc."
+        },
+        {
+          "clause_code": "Điều 6, Khoản 3",
+          "topic": "Đồng chi trả",
+          "title": "Cơ chế đồng chi trả ưu đãi PTI Bạc Vàng",
+          "content": "Đồng chi trả 0% tại bệnh viện công lập và chỉ 10% tại bệnh viện tư nhân/quốc tế đối với mọi độ tuổi từ 50 đến 72."
+        },
+        {
+          "clause_code": "Điều 9, Khoản 2",
+          "topic": "Loại trừ",
+          "title": "Điểm loại trừ PTI Bạc Vàng",
+          "content": "Không bảo hiểm cho chi phí phát sinh ngoài lãnh thổ Việt Nam, điều trị vô sinh/thẩm mỹ, rối loạn tâm thần và bệnh lý có sẵn chưa qua thời gian chờ 365 ngày."
+        }
+      ]
+    }
+  ]
+}
